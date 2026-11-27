@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gamey the Elder · Liberator of lost games</title>
+<meta name="description" content="Ports and demakes for NES, SNES, N64 and the web. Book I: Classic DK & DK Jr in Donkey Kong Country.">
+<meta property="og:title" content="Gamey the Elder · Liberator of lost games">
+<meta property="og:description" content="Book I is out: the 1981 arcade Kongs take over Donkey Kong Country.">
+<meta property="og:image" content="https://gameytheelder.github.io/img/og.png">
+<meta property="og:url" content="https://gameytheelder.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<style>
+@font-face { font-family:"Cinzel"; src:url("fonts/Cinzel[wght].ttf"); font-weight:400 900; font-display:swap; }
+@font-face { font-family:"Fell"; src:url("fonts/IMFeENrm28P.ttf"); font-display:swap; }
+@font-face { font-family:"Fell"; font-style:italic; src:url("fonts/IMFeENit28P.ttf"); font-display:swap; }
+:root { --ink:#1e1812; --ink2:#4a3a28; --rubric:#7a2418; --paper:#dcc6a0; }
+* { box-sizing:border-box; }
+html { background:var(--paper) url("img/paper.jpg") center / cover fixed; }
+body { margin:0; color:var(--ink); font:21px/1.55 "Fell", Georgia, serif; }
+main { max-width:760px; margin:0 auto; padding:40px 28px 72px; }
+a { color:var(--rubric); text-decoration-thickness:1px; text-underline-offset:3px; }
+.rule { border:0; border-top:2px solid var(--ink); border-bottom:1px solid var(--ink); height:5px; margin:22px 0; }
+.rule.thin { border-top-width:1px; height:4px; margin:36px 0 18px; }
+
+header { text-align:center; }
+header img { width:min(380px, 80%); height:auto; display:block; margin:0 auto -6px; }
+h1 { font-family:"Cinzel", serif; font-weight:700; font-size:clamp(54px, 11vw, 92px); letter-spacing:.06em; line-height:1; margin:8px 0 0; }
+.sub { font-family:"Cinzel", serif; color:var(--rubric); font-size:clamp(20px, 4vw, 30px); letter-spacing:.35em; margin:6px 0 0; }
+.motto { font-style:italic; font-size:30px; margin:16px 0 0; }
+.lines { color:var(--ink2); margin:2px 0 0; }
+
+h2 { font-family:"Cinzel", serif; font-weight:700; letter-spacing:.12em; font-size:26px; text-align:center; margin:0 0 14px; }
+h2 small { display:block; font-family:"Fell", serif; font-style:italic; font-weight:400; letter-spacing:0; font-size:20px; color:var(--ink2); }
+p { margin:0 0 14px; text-align:justify; hyphens:auto; }
+header p, footer, .tocome { text-align:center; }
+p.dropcap::first-letter { font-family:"Cinzel", serif; font-weight:700; color:var(--rubric); float:left; font-size:74px; line-height:.86; padding:6px 10px 0 0; }
+
+.book { text-align:center; }
+.book .liber { font-family:"Cinzel", serif; color:var(--rubric); letter-spacing:.4em; font-size:18px; }
+.book h3 { font-family:"Cinzel", serif; font-weight:700; font-size:clamp(24px, 5vw, 32px); line-height:1.2; margin:6px 0 18px; }
+figure { margin:0 auto 18px; width:fit-content; max-width:100%; }
+figure .plate { border:1px solid var(--ink); padding:6px; outline:2px solid var(--ink); outline-offset:4px; background:#1e1812; }
+figure img { display:block; width:512px; max-width:100%; height:auto; image-rendering:pixelated; }
+figcaption { font-style:italic; color:var(--ink2); font-size:18px; margin-top:14px; }
+figcaption b { font-style:normal; font-family:"Cinzel", serif; font-size:15px; letter-spacing:.15em; color:var(--ink); margin-right:6px; }
+.book p { text-align:center; }
+
+.links { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin:20px 0 0; }
+.links a { font-family:"Cinzel", serif; font-weight:700; font-size:15px; letter-spacing:.14em; text-decoration:none; color:var(--ink);
+           border:2px solid var(--ink); padding:10px 16px 8px; background:rgba(255,248,230,.25); }
+.links a.seal { background:var(--rubric); border-color:var(--rubric); color:#f6ead2; }
+.links a:hover { background:var(--ink); color:#f6ead2; border-color:var(--ink); }
+
+.tocome { text-align:center; font-style:italic; color:var(--ink2); }
+footer { text-align:center; color:var(--ink2); font-size:16px; line-height:1.5; }
+footer .fin { font-family:"Cinzel", serif; letter-spacing:.5em; color:var(--ink); font-size:16px; margin-bottom:10px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="img/pliny_ink.png" width="640" height="640" alt="A woodcut-style etching of a bearded elder in the manner of Pliny the Elder, holding a game controller">
+    <h1>GAMEY</h1>
+    <div class="sub">THE ELDER</div>
+    <p class="motto">Liberator of lost games.</p>
+    <p class="lines">Ports &amp; demakes for NES · SNES · N64 · the web</p>
+  </header>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Preface<small>in which the work is explained</small></h2>
+    <p class="dropcap">Some games only ever lived on one device, and when that device died, so did they. Pliny the Elder set out to record everything the world knew before it could be forgotten; Gamey the Elder does the same for games. He rescues games that are at risk of being lost, especially the forgotten mobile games of the early 2000s, and gives them new homes on the NES, SNES, N64 and the web.</p>
+    <p>Like Pliny's <i>Natural History</i>, the work is published in numbered books. Each drop is one book.</p>
+  </section>
+
+  <hr class="rule thin">
+
+  <section class="book">
+    <div class="liber">LIBER I</div>
+    <h3>Classic DK &amp; DK Jr<br>in Donkey Kong Country</h3>
+    <figure>
+      <div class="plate"><img src="https://gameytheelder.github.io/dkc-classic-dk-patcher/readme/gameplay.gif" width="512" height="448" alt="Gameplay: Classic DK swings into the intro, then runs, rolls and jumps through Jungle Hijinxs with DK Jr."></div>
+      <figcaption><b>PLATE I.</b> The arcade Kongs at large in Jungle Hijinxs.</figcaption>
+    </figure>
+    <p>The 1981 arcade Donkey Kong and Donkey Kong Jr. take over Donkey Kong Country, published in the game's 32nd anniversary week. Every place the Kongs appear is redrawn: every level animation, the world map, the HUD, the title, the menus and the intro.</p>
+    <div class="links">
+      <a class="seal" href="https://gameytheelder.github.io/dkc-classic-dk-patcher/">Patch in your browser</a>
+      <a href="https://gameytheelder.itch.io/dkc-classic-dk">itch.io</a>
+      <a href="https://github.com/GameyTheElder/dkc-classic-dk-patcher">Source</a>
+    </div>
+  </section>
+
+  <hr class="rule thin">
+
+  <section>
+    <h2>Books to come</h2>
+    <p class="tocome">More books are being written. Follow on <a href="https://gameytheelder.itch.io">itch.io</a> to hear of each one first.</p>
+  </section>
+
+  <hr class="rule">
+
+  <footer>
+    <div class="fin">FINIS</div>
+    Gamey the Elder makes free, unofficial fan works. Patches hold no original game data and need a game you own.<br>
+    All trademarks belong to their owners. Donkey Kong Country is © Nintendo / Rare.<br>
+    Set in Cinzel and IM Fell English.
+  </footer>
+</main>
+</body>
+</html>
